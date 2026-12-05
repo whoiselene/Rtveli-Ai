@@ -24,6 +24,7 @@ Snap a grape leaf → the AI tells you what's wrong → you see it spreading on 
 No agronomist on speed dial? No problem.
  
 ## `> what it can spot`
+
  
 | | disease | the tell |
 |:-:|---|---|
